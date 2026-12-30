@@ -1,0 +1,16 @@
+{
+  "relayHost": "ssh-j.com",
+  "profiles": [
+    {
+      "relayUser": "ki10sus",
+      "relayHost": "ssh-j.com",
+      "relayDevice": "winpc",
+      "deviceId": "e0bcff55-76b2-4986-9bda-14d0c67a3b64",
+      "windowsUser": "DEIN_BENUTZER",
+      "filename": "RemoteGate-ki10sus.ps1",
+      "ntfyTopic": "ki10sus",
+      "created": "2026-11-22 19:53:53"
+    }
+  ],
+  "activeDeviceId": "e0bcff55-76b2-4986-9bda-14d0c67a3b64"
+}
